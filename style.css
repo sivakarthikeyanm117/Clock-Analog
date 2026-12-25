@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url("./assets/0f1cf688-ab9a-41e7-9f8f-89c17b67e201.__CR0\,0\,970\,600_PT0_SX970_V1___.jpg ");
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat:no-repeat ;
+}
+.container{
+    height: inherit;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.clock{
+    height: 500px;
+    width: 500px;
+    background:transparent;
+    
+    border-radius: 50%;
+    border: 50px solid rgba(255, 255, 255, 0.7);
+}
+
+.clock-face{
+    height: 400px;
+    width: 400px;
+    border-radius: 50%;
+    
+    background: transparent;
+    border: 20px solid rgba(0,0,0,0.7);
+    display: flex;
+    align-items: center;
+    position: relative;
+    
+    
+    
+}
+
+
+/*  .clock {
+    height: 500px;
+    width: 500px;
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+
+    border: 2px solid rgba(255, 255, 255, 0.3);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.clock-face {
+    height: 400px;
+    width: 400px;
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.1);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+} */
+.hour{
+    height: 17px;
+    width: 30%;
+    margin-left: 20%;
+    border-radius: 8px;
+    background-color: black;
+   border: 1px dotted yellow;
+   z-index: 1;
+   transform: rotate(90deg);
+
+}
+
+.minute{
+    height: 17px;
+    width: 50%;
+    z-index: 2;
+    border-radius: 8px;
+    background-color: black;
+   border: 1px dotted yellow;
+   transform: rotate(90deg);
+
+}
+
+.second{
+    height: 5px;
+    width: 50%;
+    border-radius: 3px;
+    background-color: red;
+    z-index: 3;
+    transform: rotate(90deg);
+    transition: all ease 0.05;
+    transition-timing-function: cubic-bezier(0.1,2.7,0.58,1);
+    
+}
+
+.hand{
+position: absolute;
+transform-origin: 100%;
+}
+
+.fixture{
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%,-50%);
+height: 20px;
+width: 20px;
+border-radius: 50%;
+margin: auto;
+background-color: azure;
+border: 6px solid black;
+z-index: 4;
+}
